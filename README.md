@@ -13,4 +13,4 @@ Dana Al Mounayer and Judy Al Imam · BSc Computer Science (AI), Effat University
 | Part 2 · Qafila full report | [qafila-full-report.pdf](qafila-full-report.pdf) |
 | Qafila prototype | https://ihcc-qafila.netlify.app |
 
-All documents and the 76 references: https://judyalimam.github.io/ihcctask/
+All documents and the 77 references: https://judyalimam.github.io/ihcctask/
